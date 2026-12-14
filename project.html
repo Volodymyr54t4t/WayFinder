@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a0c">
+  <meta name="theme-color" content="#0a0a0a">
   <link rel="icon" type="image/png" href="assets/wayfinder/logo.png">
   <meta name="description" content="Детально про WAYFINDER: концепцію адаптивного пристрою для орієнтування, безпеки та підтримки самостійності.">
   <title>Про проєкт WAYFINDER — система руху та безпеки</title>
@@ -58,6 +58,26 @@
     .gallery-link{display:inline-flex;align-items:center;gap:9px;color:#c4f36b;font-size:13px;font-weight:700;margin-top:24px}
     .gallery-link:hover{color:#e1ffb1}
     @media(max-width:700px){.photo-gallery{padding:72px 0}.photo-gallery .gallery-head{display:block;margin-bottom:22px}.photo-gallery .gallery-intro{margin-top:14px;font-size:13px}.photo-grid{grid-template-columns:repeat(2,1fr);gap:10px}.photo-grid.single{grid-template-columns:1fr}.photo-grid.single .photo-card{grid-column:auto;height:min(132vw,590px)}.photo-card:nth-child(1),.photo-card:nth-child(2){grid-column:span 2;min-height:250px}.photo-card:nth-child(n+3){grid-column:span 1;min-height:190px}.photo-caption{left:13px;right:13px;bottom:13px;font-size:14px}}
+    /* Монохромна айдентика WAYFINDER */
+    :root{--bg:#0a0a0a;--panel:#151515;--text:#f7f7f7;--muted:#aaa;--lime:#fff;--line:#303030}
+    .nav{background:#0a0a0ae8;border-color:#ffffff1a}.links{color:#ccc}.links a:hover{color:#fff}
+    .pill,.button{background:#fff;color:#111}.pill:hover,.button:hover{background:#ddd}
+    .hero{background:radial-gradient(ellipse at 85% 40%,#242424 0,transparent 39%),linear-gradient(160deg,#111,#080808 70%)}
+    .hero h1 span,.kicker,.card .num,.pillar .glyph,.step-no,.priority,.privacy-item i{color:#fff}
+    .flag{background:#171717;border-color:#393939;color:#ccc}.flag b{color:#fff}
+    .card,.compact,.privacy-item{background:#151515;border-color:#303030}
+    .pillar,.selector,.select-group{background:#171717;border-color:#333}
+    .diagram{background:radial-gradient(ellipse at 50% 55%,#252525,#111 62%);border-color:#333}
+    .sensor{background:radial-gradient(circle at 40% 35%,#fff,#888 35%,#1a1a1a 70%);border-color:#ddd;box-shadow:0 0 12px #fff5}
+    .road{border-color:#333}.road strong{color:#fff}.road p{color:#bbb}
+    .statement{background:linear-gradient(120deg,#202020,#111);border-color:#383838}.statement p{color:#ccc}
+    .ecosystem,.section{border-color:#ffffff12}.priority{border-color:#555;color:#eee}
+    .row,.compact,.chips span,.privacy-item,.selector,.select-group,.plan-select label{border-color:#363636}
+    .row,.row.headrow{background:#171717}.row.headrow,.row b,.privacy-item b{color:#fff}
+    .chips span{background:#171717;color:#ddd}.selection-result{background:#202020;color:#fff}
+    .gallery-link,.gallery-link:hover{color:#fff}.photo-gallery{background:linear-gradient(180deg,#0d0d0d,#151515)}
+    .vision{background:#111;color:#fff}.vision .head p{color:#ccc}.vision .road{border-color:#444}.vision .road p{color:#bbb}.vision .roadmap{border-color:#444}.vision .check{background:#1a1a1a;border-color:#363636}.vision .check b{color:#fff}.vision .check p{color:#bbb}
+    .mobile{background:#111;border-color:#333}.mobile a{color:#eee;border-color:#ffffff18}
   </style>
 </head>
 <body>
